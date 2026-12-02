@@ -1,8 +1,8 @@
 {
   "name": "kyouyuu",
-  "version": "0.21.0",
+  "version": "0.21.1",
   "description": "Code shared by the Kōkūzu, Kōro and Kansei flight-simulation apps",
-  "license": "UNLICENSED",
+  "license": "LGPL-3.0-or-later",
   "private": true,
   "type": "module",
   "engines": {
@@ -139,7 +139,8 @@
     "./style/fonts/*": "./dist/style/fonts/*"
   },
   "files": [
-    "dist"
+    "dist",
+    "COPYING"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json && node scripts/copy-style.mjs",

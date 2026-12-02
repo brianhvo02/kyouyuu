@@ -6,6 +6,12 @@ All notable changes to Kyōyū (共有) are recorded here, newest first. The for
 
 ## [Unreleased]
 
+## [0.21.1] - 2026-12-01
+
+### Changed
+
+- Kyōyū is now free software under the GNU Lesser General Public License, version 3 or later (`LICENSE`, with the GPL it builds on in `COPYING`). It was all rights reserved before. The bundled fonts keep their own SIL Open Font License.
+
 ## [0.21.0] - 2026-11-21
 
 ### Changed

@@ -4,9 +4,19 @@
   "name": "Kyōyū (共有)",
   "summary": "Code shared by the Kyoten Kūkō flight-simulation apps",
   "url": "https://github.com/brianhvo02/kyouyuu",
-  "version": "0.21.0",
-  "released": "2026-11-21",
+  "version": "0.21.1",
+  "released": "2026-12-01",
   "changelog": [
+    {
+      "version": "0.21.1",
+      "date": "2026-12-01",
+      "added": [],
+      "changed": [
+        "Kyōyū is now free software under the GNU Lesser General Public License, version 3 or later (`LICENSE`, with the GPL it builds on in `COPYING`). It was all rights reserved before. The bundled fonts keep their own SIL Open Font License."
+      ],
+      "fixed": [],
+      "removed": []
+    },
     {
       "version": "0.21.0",
       "date": "2026-11-21",

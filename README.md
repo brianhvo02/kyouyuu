@@ -140,3 +140,7 @@ when that app moves its pin.
 The build also copies `src/style/` (CSS, fonts, licences) to `dist/style/`. The Mincho subset is made
 by `node scripts/subset-jp.mjs <NotoSerifJP[wght].ttf>` (the variable font from Google's font
 repository) whenever the family's names change; commit the font it writes.
+
+## License
+
+Kyōyū is free software under the [GNU Lesser General Public License, version 3 or later](LICENSE), which builds on the [GNU General Public License](COPYING). Apps may use it whatever their own license. The fonts in `src/style/fonts/` keep their own licences, the SIL Open Font License, beside each font.
